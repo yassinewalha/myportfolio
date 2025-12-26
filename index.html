@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yassine Walha - Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header navbar">
+        <div class="container">
+            <div class="header-content">
+                <!-- Left: Empty space for balance -->
+                <div class="header-left"></div>
+                
+                <!-- Center: Download CV Button -->
+                <div class="header-center">
+                    <button id="download-cv-btn" class="download-cv-btn">
+                        <span class="btn-text">Télécharger mon CV</span>
+                        <span class="btn-hover-bg"></span>
+                    </button>
+                </div>
+                
+                <!-- Right: Language Switcher -->
+                <div class="header-right">
+                    <button id="language-toggle" class="language-btn">
+                        <span class="language-text">FR</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+     <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-title">
+                    <div class="title-row">
+                        <h1 class="hero-name">Yassine Walha</h1>
+                        <div class="wave">
+                            <img src="assets/images/home/banner/wave-icon.svg" alt="wave" width="62" height="62">
+                        </div>
+                    </div>
+                    <h2 class="hero-subtitle" id="hero-subtitle">
+                        Étudiant en Master d'Ingénierie Informatique
+                    </h2>
+                </div>
+                <p class="hero-description" id="hero-description">
+                    Recherche un stage ou alternance en développement web, IA ou Data science
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT BAR -->
+    <section class="contact-bar-section">
+        <div class="border-top"></div>
+        <div class="container">
+            <div class="contact-bar" id="contact-bar">
+                <!-- Contact items will be inserted by JavaScript -->
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT ME SECTION -->
+<section id="about" class="about-me-section">
+    <div class="about-bg">
+        <img src="assets/images/home/about-me/resume-bg-img.svg" alt="background" class="bg-image">
+    </div>
+    
+    <div class="about-content">
+        <div class="container">
+            <!-- Title Row -->
+            <div class="about-title-row">
+                <h2 class="about-title" id="about-title">À Propos</h2>
+                <p class="about-number">( 01 )</p>
+            </div>
+
+            <!-- Main Content -->
+            <div class="about-main">
+                <!-- Left: Image -->
+                <div class="about-image">
+                    <img src="assets/images/home/about-me/about-banner-img.svg" alt="About me" class="about-banner">
+                </div>
+
+                <!-- Right: Content -->
+                <div class="about-details">
+                    <p class="about-paragraph" id="about-paragraph">
+                        Étudiant en Master d'Ingénierie Informatique à CESI, je me spécialise en développement web full-stack et intelligence artificielle. Je cherche un stage ou une alternance pour mettre mes compétences en pratique et contribuer à des projets concrets.
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="about-stats" id="about-stats">
+                        <!-- Stats will be populated by JavaScript -->
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="about-languages">
+                        <div class="language-title-row">
+                            <img src="assets/images/icon/lang-icon.svg" alt="Language icon" class="lang-icon">
+                            <p class="language-title" id="language-title">Langues</p>
+                        </div>
+                        <div class="language-tags" id="language-tags">
+                            <!-- Languages will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- EDUCATION & SKILLS SECTION -->
+<section id="education-skills" class="education-skills-section">
+    <div class="border-t border-softGray overflow-hidden">
+        <div class="container relative z-10">
+            <img
+                src="assets/images/home/education-skill/edu-skill-vector.svg"
+                alt="vector"
+                class="edu-skill-vector no-print"
+                width="260"
+                height="170"
+            />
+
+            <!-- REDUCE THIS PADDING: change py-16 md:py-32 to compact-padding -->
+            <div class="relative z-10 compact-padding">
+                <!-- Title -->
+                <div class="education-title-row xl:mb-16">
+                    <h2 id="edu-title">Éducation & Compétences</h2>
+                    <p class="education-number">( 02 )</p>
+                </div>
+
+                <!-- Content -->
+                <div class="education-main xl:gap-20">
+                    <!-- Education timeline -->
+                    <div class="education-timeline lg:max-w-md" id="education-list">
+                        <!-- JS inserts education items -->
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="skills-grid xs:grid-cols-3 xl:gap-7" id="skills-grid">
+                        <!-- JS inserts skills -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- PROJECTS -->
+<section id="projects" class="projects-section soft-gray-bg">
+  <div class="border-t border-softGray overflow-hidden">
+    <div class="container relative z-10">
+      <div class="relative z-10 compact-padding">
+
+        <!-- Title -->
+        <div class="education-title-row xl:mb-16">
+          <h2 id="projects-title">Projets</h2>
+          <p class="education-number">( 03 )</p>
+        </div>
+
+        <!-- Content -->
+        <div id="projects-grid"></div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- MODAL -->
+<div id="project-modal">
+  <div class="overlay" onclick="closeProjectModal()"></div>
+  <div class="modal-box">
+    <button class="close" onclick="closeProjectModal()">✕</button>
+    
+    <!-- Header with Image -->
+    <div class="modal-header">
+      <img src="" alt="" class="modal-image">
+      <div class="header-overlay">
+        <div class="project-badge">
+          <span class="modal-meta"></span>
+        </div>
+        <h3 class="modal-title"></h3>
+        <p class="modal-client"></p>
+      </div>
+    </div>
+    
+    <!-- Content Container -->
+    <div class="modal-content">
+      
+      <!-- Description Section -->
+      <div class="modal-section">
+        <h4 class="section-title" data-fr="Description du Projet" data-en="Project Description"></h4>
+        <p class="modal-desc"></p>
+      </div>
+      
+      <!-- Project Details Grid -->
+      <div class="details-grid">
+        <div class="detail-card">
+          <div class="detail-icon">📅</div>
+          <div class="detail-content">
+            <h5 data-fr="Durée" data-en="Duration"></h5>
+            <p class="detail-value duration">3 mois</p>
+          </div>
+        </div>
+        
+        <div class="detail-card">
+          <div class="detail-icon">👥</div>
+          <div class="detail-content">
+            <h5 data-fr="Équipe" data-en="Team"></h5>
+            <p class="detail-value team-size">Personnel</p>
+          </div>
+        </div>
+        
+        <div class="detail-card">
+          <div class="detail-icon">🎯</div>
+          <div class="detail-content">
+            <h5 data-fr="Rôle Principal" data-en="Main Role"></h5>
+            <p class="detail-value role">Développeur Full-Stack</p>
+          </div>
+        </div>
+        
+        <div class="detail-card">
+          <div class="detail-icon">🏷️</div>
+          <div class="detail-content">
+            <h5 data-fr="Catégorie" data-en="Category"></h5>
+            <p class="detail-value category">Application Web</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Technologies Section -->
+      <div class="modal-section">
+        <h4 class="section-title" data-fr="Stack Technologique" data-en="Technology Stack"></h4>
+        <div class="modal-techs"></div>
+      </div>
+      
+      <!-- Key Features Section -->
+      <div class="modal-section">
+        <h4 class="section-title" data-fr="Fonctionnalités Clés" data-en="Key Features"></h4>
+        <ul class="features-list"></ul>
+      </div>
+      
+      <!-- Challenges & Solutions -->
+      <div class="modal-section">
+        <h4 class="section-title" data-fr="Défis & Solutions" data-en="Challenges & Solutions"></h4>
+        <div class="challenges-content"></div>
+      </div>
+      
+      <!-- Results/Impact -->
+      <div class="modal-section highlight-section">
+        <h4 class="section-title" data-fr="Résultats & Impact" data-en="Results & Impact"></h4>
+        <ul class="results-list"></ul>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<!-- CONTACT -->
+<section id="contact">
+  <div class="border-t border-softGray overflow-hidden">
+    <div class="container relative z-10 py-16 md:py-32">
+
+      <!-- TITLE -->
+      <div class="education-title-row xl:mb-16">
+        <h2 id="contact-title">CONTACT</h2>
+        <p class="education-number">( 04 )</p>
+      </div>
+
+      <p class="contact-subtitle" id="contact-subtitle">
+        Envoyez-moi un message
+      </p>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-container">
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://formspree.io/f/xlgrqpez"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="name" id="label-name">Nom</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Votre nom"
+              required
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email" id="label-email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="votre.email@example.com"
+              required
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="subject" id="label-subject">Sujet</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="De quoi s'agit-il ?"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message" id="label-message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Votre message ici..."
+              rows="5"
+              required
+              class="form-textarea"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submit-btn">
+            Envoyer le message
+          </button>
+
+          <div id="form-message" class="form-message"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+    <!-- Rest of your content -->
+    
+    <script src="script.js"></script>
+</body>
+</html>
